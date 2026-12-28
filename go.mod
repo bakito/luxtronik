@@ -1,6 +1,6 @@
 module github.com/bakito/luxtronik
 
-go 1.27.2
+go 1.27.5
 
 require (
 	github.com/samber/lo v1.53.0
